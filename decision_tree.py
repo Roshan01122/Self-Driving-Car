@@ -10,9 +10,8 @@ if not cap.isOpened():
 
 model = YOLO("yolov8n.pt")
 
-# -----------------------------
 # DRAW NEURAL NETWORK
-# -----------------------------
+
 def draw_nn(frame, inputs, hidden, output):
 
     base_x = 420
